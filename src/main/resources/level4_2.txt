@@ -1,0 +1,8 @@
+C M N 1 4 2 8 A 9 9 9 6
+7 H 4 F 1 K F 8 J B L 9
+8 K B J 4 3 K M M E F 1
+M 2 5 6 L D N 7 F 3 Q G
+2 3 H 5 J G E 1 E E L G
+C P A B L C 6 D H 7 P A
+D H G P 3 Q 7 N 5 6 Q D
+B A 8 P 5 Q 4 J N 2 C K
