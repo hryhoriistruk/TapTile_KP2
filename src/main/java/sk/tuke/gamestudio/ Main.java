@@ -1,11 +1,13 @@
-package org.taptile;
+package org.gamestudio;
 
-import org.taptile.ui.ConsoleUI;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-public class Main {
+@SpringBootApplication
+public class GameStudioHryhoryApplication {
+
     public static void main(String[] args) {
-        ConsoleUI consoleUI = new ConsoleUI();
-
-        consoleUI.playGame();
+        SpringApplication.run(GameStudioHryhoryApplication.class, args);
     }
+
 }
