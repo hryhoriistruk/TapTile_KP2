@@ -62,3 +62,5 @@ Use the [standard Maven directory layout](https://maven.apache.org/guides/introd
 https://youtu.be/L4GYhMceTxU?si=h52qUQtFyVVsT3sr
 2 odovzdavka:
 https://youtu.be/k8OYcgevpOc
+3 odovzdavka:
+https://youtu.be/J1qLIyo1lnY
