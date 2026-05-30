@@ -1,4 +1,4 @@
-package org.taptile.core.exceptions;
+package sk.tuke.gamestudio.game.exceptions;
 
 public class FieldSizeException extends RuntimeException {
     private final int fieldSize;

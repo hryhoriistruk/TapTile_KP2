@@ -1,8 +1,8 @@
-import org.junit.Assert;
-import org.junit.Test;
-import org.taptile.core.entity.Comment;
-import org.taptile.core.services.CommentService;
-import org.taptile.core.services.CommentServiceJDBC;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.Assertions;
+import sk.tuke.gamestudio.entity.Comment;
+import sk.tuke.gamestudio.service.CommentService;
+import sk.tuke.gamestudio.service.CommentServiceJDBCImpl;
 
 import java.util.Date;
 import java.util.List;
@@ -11,7 +11,7 @@ public class CommentServiceTest {
     private final CommentService commentService;
 
     public CommentServiceTest() {
-        commentService = new CommentServiceJDBC();
+        commentService = new CommentServiceJDBCImpl();
     }
 
     @Test
@@ -24,7 +24,7 @@ public class CommentServiceTest {
 
         List<Comment> comments = commentService.getComments("org/sudoku");
 
-        Assert.assertEquals(2, comments.size());
+        Assertions.assertEquals(2, comments.size());
     }
 
     @Test
@@ -33,6 +33,6 @@ public class CommentServiceTest {
 
         List<Comment> comments = commentService.getComments("org/sudoku");
 
-        Assert.assertEquals(0, comments.size());
+        Assertions.assertEquals(0, comments.size());
     }
 }

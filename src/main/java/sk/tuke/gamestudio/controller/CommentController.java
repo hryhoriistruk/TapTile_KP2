@@ -1,10 +1,11 @@
-package org.gamestudio.controller;
+package sk.tuke.gamestudio.controller;
 
 import jakarta.persistence.EntityNotFoundException;
+import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
-import org.gamestudio.dto.request.CommentRequest;
-import org.gamestudio.dto.response.CommentResponse;
-import org.gamestudio.service.CommentService;
+import sk.tuke.gamestudio.dto.request.CommentRequest;
+import sk.tuke.gamestudio.dto.response.CommentResponse;
+import sk.tuke.gamestudio.service.CommentService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
@@ -13,13 +14,13 @@ import java.net.URI;
 import java.util.List;
 
 @RestController
-@RequestMapping("/api/v1/comments")
+@RequestMapping("/api/v1/comments/")
 @RequiredArgsConstructor
 public class CommentController {
     private final CommentService commentService;
 
     @PostMapping
-    public ResponseEntity<CommentResponse> createComment(@RequestBody CommentRequest commentRequest) {
+    public ResponseEntity<CommentResponse> createComment(@Valid @RequestBody CommentRequest commentRequest) {
         CommentResponse commentResponse = commentService.createComment(commentRequest);
 
         URI location = ServletUriComponentsBuilder
@@ -41,7 +42,7 @@ public class CommentController {
         return ResponseEntity.ok(commentService.findAllComments());
     }
 
-    @GetMapping("{game}")
+    @GetMapping("/by-game/{game}")
     public ResponseEntity<List<CommentResponse>> findAllCommentsByGame(@PathVariable String game) {
         return ResponseEntity.ok(commentService.findCommentsByGame(game));
     }

@@ -1,17 +1,17 @@
-package org.taptile.ui;
+package sk.tuke.gamestudio.game.ui;
 
-import org.taptile.core.Field;
-import org.taptile.core.Level;
-import org.taptile.core.Tile;
-import org.taptile.core.TileState;
-import org.taptile.core.entity.Comment;
-import org.taptile.core.entity.Rating;
-import org.taptile.core.entity.Score;
-import org.taptile.core.generation.strategies.EasyStrategy;
-import org.taptile.core.generation.strategies.HardStrategy;
-import org.taptile.core.generation.strategies.MiddleStrategy;
-import org.taptile.core.generation.strategies.Strategy;
-import org.taptile.core.services.*;
+import sk.tuke.gamestudio.game.Field;
+import sk.tuke.gamestudio.game.Level;
+import sk.tuke.gamestudio.game.Tile;
+import sk.tuke.gamestudio.game.TileState;
+import sk.tuke.gamestudio.entity.Comment;
+import sk.tuke.gamestudio.entity.Rating;
+import sk.tuke.gamestudio.entity.Score;
+import sk.tuke.gamestudio.game.generation.strategies.EasyStrategy;
+import sk.tuke.gamestudio.game.generation.strategies.HardStrategy;
+import sk.tuke.gamestudio.game.generation.strategies.MiddleStrategy;
+import sk.tuke.gamestudio.game.generation.strategies.Strategy;
+import sk.tuke.gamestudio.service.*;
 
 import java.util.*;
 import java.util.regex.Matcher;
@@ -29,9 +29,9 @@ public class ConsoleUI {
 
     private final Scanner scanner = new Scanner(System.in);
     private Field field;
-    private final CommentService commentService = new CommentServiceJDBC();
-    private final RatingService ratingService = new RatingServiceJDBC();
-    private final ScoreService scoreService = new ScoreServiceJDBC();
+    private final CommentService commentService = new CommentServiceJDBCImpl();
+    private final RatingService ratingService = new RatingServiceJDBCImpl();
+    private final ScoreService scoreService = new ScoreServiceJDBCImpl();
     private final Random random = new Random();
 
     public void playGame() {

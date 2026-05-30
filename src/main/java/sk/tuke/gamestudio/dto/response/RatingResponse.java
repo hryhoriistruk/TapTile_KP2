@@ -1,4 +1,4 @@
-package org.gamestudio.dto.response;
+package sk.tuke.gamestudio.dto.response;
 
 import java.util.Date;
 

@@ -1,4 +1,4 @@
-package org.taptile.core.generation.strategies;
+package sk.tuke.gamestudio.game.generation.strategies;
 
 import java.util.Random;
 
@@ -28,5 +28,13 @@ public abstract class Strategy {
                 random.nextInt(minLevel, maxLevel + 1) : minLevel;
 
         return String.format("level%d_%d.txt", levelNum, random.nextInt(1, 5));
+    }
+
+    public int[] getFieldDimensions() {
+        return new int[]{8, 8};
+    }
+
+    public int getInitialScore() {
+        return getScore();
     }
 }

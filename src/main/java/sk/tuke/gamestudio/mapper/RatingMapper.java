@@ -1,8 +1,8 @@
-package org.gamestudio.mapper;
+package sk.tuke.gamestudio.mapper;
 
-import org.gamestudio.dto.request.RatingRequest;
-import org.gamestudio.dto.response.RatingResponse;
-import org.gamestudio.entity.Rating;
+import sk.tuke.gamestudio.dto.request.RatingRequest;
+import sk.tuke.gamestudio.dto.response.RatingResponse;
+import sk.tuke.gamestudio.entity.Rating;
 import org.mapstruct.Mapper;
 
 @Mapper(componentModel = "spring")

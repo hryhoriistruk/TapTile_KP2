@@ -1,8 +1,8 @@
-package org.taptile.core;
+package sk.tuke.gamestudio.game;
 
 import lombok.Getter;
 import lombok.Setter;
-import org.taptile.core.utils.GenerationUtil;
+import sk.tuke.gamestudio.game.utils.GenerationUtil;
 
 import java.util.stream.IntStream;
 
@@ -14,6 +14,18 @@ public class Field {
     private final Tile[][] tiles;
     private final GenerationUtil generationUtil = new GenerationUtil();
     private int score;
+
+    public int getRowCount() {
+        return rowCount;
+    }
+
+    public int getColumnCount() {
+        return columnCount;
+    }
+
+    public int getScore() {
+        return score;
+    }
 
     public Field(int rowCount, int columnCount, int score) {
         this.rowCount = rowCount;

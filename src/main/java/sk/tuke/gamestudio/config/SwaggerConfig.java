@@ -1,4 +1,4 @@
-package org.gamestudio.config;
+package sk.tuke.gamestudio.config;
 
 import io.swagger.v3.oas.annotations.OpenAPIDefinition;
 import io.swagger.v3.oas.annotations.info.Info;

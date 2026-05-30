@@ -1,4 +1,4 @@
-package org.taptile.core.services;
+package sk.tuke.gamestudio.service;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

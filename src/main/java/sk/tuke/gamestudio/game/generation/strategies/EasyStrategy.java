@@ -1,4 +1,4 @@
-package org.taptile.core.generation.strategies;
+package sk.tuke.gamestudio.game.generation.strategies;
 
 public class EasyStrategy extends Strategy {
     public EasyStrategy() {

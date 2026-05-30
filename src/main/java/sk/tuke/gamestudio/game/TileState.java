@@ -1,4 +1,4 @@
-package org.taptile.core;
+package sk.tuke.gamestudio.game;
 
 public enum TileState {
     VISIBLE,

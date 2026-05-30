@@ -1,4 +1,4 @@
-package org.taptile.core.generation.strategies;
+package sk.tuke.gamestudio.game.generation.strategies;
 
 public class MiddleStrategy extends Strategy {
     public MiddleStrategy() {

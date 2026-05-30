@@ -1,9 +1,9 @@
-package org.taptile.core;
+package sk.tuke.gamestudio.game;
 
 import lombok.Getter;
 import lombok.Setter;
-import org.taptile.core.generation.FieldFabric;
-import org.taptile.core.generation.strategies.Strategy;
+import sk.tuke.gamestudio.game.generation.FieldFabric;
+import sk.tuke.gamestudio.game.generation.strategies.Strategy;
 
 @Setter
 @Getter

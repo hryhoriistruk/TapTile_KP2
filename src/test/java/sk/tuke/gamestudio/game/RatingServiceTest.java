@@ -1,8 +1,8 @@
-import org.junit.Assert;
-import org.junit.Test;
-import org.taptile.core.entity.Rating;
-import org.taptile.core.services.RatingService;
-import org.taptile.core.services.RatingServiceJDBC;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.Assertions;
+import sk.tuke.gamestudio.entity.Rating;
+import sk.tuke.gamestudio.service.RatingService;
+import sk.tuke.gamestudio.service.RatingServiceJDBCImpl;
 
 import java.util.Date;
 
@@ -10,7 +10,7 @@ public class RatingServiceTest {
     private final RatingService ratingService;
 
     public RatingServiceTest() {
-        ratingService = new RatingServiceJDBC();
+        ratingService = new RatingServiceJDBCImpl();
     }
 
     @Test
@@ -21,7 +21,7 @@ public class RatingServiceTest {
 
         var rating = ratingService.getRating("org/sudoku", "Jaro");
 
-        Assert.assertEquals(playerRating.getRating(), rating);
+        Assertions.assertEquals(playerRating.getRating(), rating);
     }
 
     @Test
@@ -36,7 +36,7 @@ public class RatingServiceTest {
 
         var averageRating = ratingService.getAverageRating("org/sudoku");
 
-        Assert.assertEquals(125, averageRating);
+        Assertions.assertEquals(125, averageRating);
     }
 
     @Test
@@ -45,6 +45,6 @@ public class RatingServiceTest {
 
         var rating = ratingService.getRating("org/sudoku", "Jaro");
 
-        Assert.assertEquals(-1, rating);
+        Assertions.assertEquals(-1, rating);
     }
 }

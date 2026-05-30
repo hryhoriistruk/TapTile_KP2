@@ -1,4 +1,4 @@
-package org.taptile.core.exceptions;
+package sk.tuke.gamestudio.game.exceptions;
 
 public class LevelNotGeneratedException extends RuntimeException {
     public LevelNotGeneratedException(String message) {

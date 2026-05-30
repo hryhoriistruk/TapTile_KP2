@@ -1,8 +1,8 @@
-package org.gamestudio.mapper;
+package sk.tuke.gamestudio.mapper;
 
-import org.gamestudio.dto.request.ScoreRequest;
-import org.gamestudio.dto.response.ScoreResponse;
-import org.gamestudio.entity.Score;
+import sk.tuke.gamestudio.dto.request.ScoreRequest;
+import sk.tuke.gamestudio.dto.response.ScoreResponse;
+import sk.tuke.gamestudio.entity.Score;
 import org.mapstruct.Mapper;
 import org.mapstruct.MappingTarget;
 

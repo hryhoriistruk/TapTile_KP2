@@ -1,4 +1,4 @@
-package org.gamestudio.entity;
+package sk.tuke.gamestudio.entity;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -28,4 +28,31 @@ public class Rating {
 
     @NonNull
     private Date ratedOn;
+
+    public Rating(String game, String player, Integer rating, Date ratedOn) {
+        this.game = game;
+        this.player = player;
+        this.rating = rating;
+        this.ratedOn = ratedOn;
+    }
+
+    public Long getId() {
+        return id;
+    }
+
+    public String getGame() {
+        return game;
+    }
+
+    public String getPlayer() {
+        return player;
+    }
+
+    public Integer getRating() {
+        return rating;
+    }
+
+    public Date getRatedOn() {
+        return ratedOn;
+    }
 }

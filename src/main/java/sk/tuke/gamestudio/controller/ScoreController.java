@@ -1,10 +1,10 @@
-package org.gamestudio.controller;
+package sk.tuke.gamestudio.controller;
 
 import jakarta.persistence.EntityNotFoundException;
 import lombok.RequiredArgsConstructor;
-import org.gamestudio.dto.request.ScoreRequest;
-import org.gamestudio.dto.response.ScoreResponse;
-import org.gamestudio.service.ScoreService;
+import sk.tuke.gamestudio.dto.request.ScoreRequest;
+import sk.tuke.gamestudio.dto.response.ScoreResponse;
+import sk.tuke.gamestudio.service.ScoreService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
@@ -13,7 +13,7 @@ import java.net.URI;
 import java.util.List;
 
 @RestController
-@RequestMapping("/api/v1/scores")
+@RequestMapping("/api/v1/scores/")
 @RequiredArgsConstructor
 public class ScoreController {
     private final ScoreService scoreService;

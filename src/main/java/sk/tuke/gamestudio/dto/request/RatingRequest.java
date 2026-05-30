@@ -1,4 +1,4 @@
-package org.gamestudio.dto.request;
+package sk.tuke.gamestudio.dto.request;
 
 import jakarta.validation.constraints.*;
 

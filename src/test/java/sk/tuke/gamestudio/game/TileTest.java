@@ -1,7 +1,7 @@
-import org.junit.Assert;
-import org.junit.Test;
-import org.taptile.core.Tile;
-import org.taptile.core.TileState;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.Assertions;
+import sk.tuke.gamestudio.game.Tile;
+import sk.tuke.gamestudio.game.TileState;
 
 import java.util.Random;
 
@@ -20,28 +20,28 @@ public class TileTest {
 
     @Test
     public void getSymbolTest() {
-        Assert.assertTrue(tile.getSymbol() > 33 && tile.getSymbol() < 127);
+        Assertions.assertTrue(tile.getSymbol() > 33 && tile.getSymbol() < 127);
     }
 
     @Test
     public void getStateTest() {
-        Assert.assertEquals(TileState.VISIBLE, tile.getState());
+        Assertions.assertEquals(TileState.VISIBLE, tile.getState());
     }
 
     @Test
     public void setStateTest() {
         tile.setState(TileState.MATCHED);
 
-        Assert.assertEquals(TileState.MATCHED, tile.getState());
+        Assertions.assertEquals(TileState.MATCHED, tile.getState());
     }
 
     @Test
     public void getRowTest() {
-        Assert.assertTrue(tile.getRow() > 0);
+        Assertions.assertTrue(tile.getRow() > 0);
     }
 
     @Test
     public void getColTest() {
-        Assert.assertTrue(tile.getCol() > 0);
+        Assertions.assertTrue(tile.getCol() > 0);
     }
 }

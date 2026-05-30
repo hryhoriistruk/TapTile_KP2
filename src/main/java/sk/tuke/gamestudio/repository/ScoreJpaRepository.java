@@ -1,6 +1,6 @@
-package org.gamestudio.repository;
+package sk.tuke.gamestudio.repository;
 
-import org.gamestudio.entity.Score;
+import sk.tuke.gamestudio.entity.Score;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

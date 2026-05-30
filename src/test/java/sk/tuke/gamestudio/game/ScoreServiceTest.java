@@ -1,8 +1,8 @@
-import org.junit.Assert;
-import org.junit.Test;
-import org.taptile.core.entity.Score;
-import org.taptile.core.services.ScoreService;
-import org.taptile.core.services.ScoreServiceJDBC;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.Assertions;
+import sk.tuke.gamestudio.entity.Score;
+import sk.tuke.gamestudio.service.ScoreService;
+import sk.tuke.gamestudio.service.ScoreServiceJDBCImpl;
 
 import java.util.Date;
 
@@ -10,14 +10,14 @@ public class ScoreServiceTest {
     private final ScoreService scoreService;
 
     public ScoreServiceTest() {
-        scoreService = new ScoreServiceJDBC();
+        scoreService = new ScoreServiceJDBCImpl();
     }
 
     @Test
     public void reset() {
         scoreService.reset();
 
-        Assert.assertEquals(0, scoreService.getTopScores("org/sudoku").size());
+        Assertions.assertEquals(0, scoreService.getTopScores("org/sudoku").size());
     }
 
     @Test
@@ -30,13 +30,13 @@ public class ScoreServiceTest {
 
         var scores = scoreService.getTopScores("org/sudoku");
 
-        Assert.assertEquals(1, scores.size());
+        Assertions.assertEquals(1, scores.size());
 
-        Assert.assertEquals("org/sudoku", scores.get(0).getGame());
+        Assertions.assertEquals("org/sudoku", scores.get(0).getGame());
 
-        Assert.assertEquals("Jaro", scores.get(0).getPlayer());
+        Assertions.assertEquals("Jaro", scores.get(0).getPlayer());
 
-        Assert.assertEquals(100, scores.get(0).getPoints());
+        Assertions.assertEquals(100, scores.get(0).getPoints());
     }
 
 
@@ -52,19 +52,19 @@ public class ScoreServiceTest {
 
         var scores = scoreService.getTopScores("org/sudoku");
 
-        Assert.assertEquals(3, scores.size());
+        Assertions.assertEquals(3, scores.size());
 
-        Assert.assertEquals("org/sudoku", scores.get(0).getGame());
-        Assert.assertEquals("Katka", scores.get(0).getPlayer());
-        Assert.assertEquals(150, scores.get(0).getPoints());
+        Assertions.assertEquals("org/sudoku", scores.get(0).getGame());
+        Assertions.assertEquals("Katka", scores.get(0).getPlayer());
+        Assertions.assertEquals(150, scores.get(0).getPoints());
 
-        Assert.assertEquals("org/sudoku", scores.get(1).getGame());
-        Assert.assertEquals("Jaro", scores.get(1).getPlayer());
-        Assert.assertEquals(120, scores.get(1).getPoints());
+        Assertions.assertEquals("org/sudoku", scores.get(1).getGame());
+        Assertions.assertEquals("Jaro", scores.get(1).getPlayer());
+        Assertions.assertEquals(120, scores.get(1).getPoints());
 
-        Assert.assertEquals("org/sudoku", scores.get(2).getGame());
-        Assert.assertEquals("Jaro", scores.get(2).getPlayer());
-        Assert.assertEquals(100, scores.get(2).getPoints());
+        Assertions.assertEquals("org/sudoku", scores.get(2).getGame());
+        Assertions.assertEquals("Jaro", scores.get(2).getPlayer());
+        Assertions.assertEquals(100, scores.get(2).getPoints());
     }
 
 }

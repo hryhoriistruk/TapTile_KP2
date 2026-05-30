@@ -1,4 +1,4 @@
-package org.taptile.core;
+package sk.tuke.gamestudio.game;
 
 import lombok.Getter;
 import lombok.Setter;
@@ -16,6 +16,26 @@ public class Tile {
         this.row = row;
         this.col = col;
         this.state = TileState.VISIBLE;
+    }
+
+    public TileState getState() {
+        return state;
+    }
+
+    public void setState(TileState state) {
+        this.state = state;
+    }
+
+    public char getSymbol() {
+        return symbol;
+    }
+
+    public int getRow() {
+        return row;
+    }
+
+    public int getCol() {
+        return col;
     }
 
     public String toString() {

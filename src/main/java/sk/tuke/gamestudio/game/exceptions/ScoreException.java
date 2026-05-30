@@ -1,4 +1,4 @@
-package org.taptile.core.exceptions;
+package sk.tuke.gamestudio.game.exceptions;
 
 public class ScoreException extends RuntimeException {
     public ScoreException(String message) {

@@ -1,8 +1,8 @@
-package org.taptile.core.generation;
+package sk.tuke.gamestudio.game.generation;
 
-import org.taptile.core.Field;
-import org.taptile.core.exceptions.LevelNotGeneratedException;
-import org.taptile.core.generation.strategies.Strategy;
+import sk.tuke.gamestudio.game.Field;
+import sk.tuke.gamestudio.game.exceptions.LevelNotGeneratedException;
+import sk.tuke.gamestudio.game.generation.strategies.Strategy;
 
 import java.io.BufferedReader;
 import java.io.InputStream;
@@ -34,6 +34,6 @@ public class GenerationFabric {
         char[][] levelArray = levelData.toArray(new char[0][]);
 
         return new Field(levelArray.length, levelArray[0].length,
-                levelArray, strategy.getScore());
+                strategy.getScore());
     }
 }
